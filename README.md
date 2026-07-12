@@ -6,5 +6,5 @@
 Building software and exploring new technologies.</h3>
 
 
-![visitors](https://komarev.com/ghpvc/?username=KiAnA-Jj&label=Profile%20views&color=0e75b6&style=flat)
+
 
