@@ -1,10 +1,18 @@
-![MasterHead](https://user-images.githubusercontent.com/80781196/190216139-7697aa5a-c9a0-4bd6-80bf-3aca76a2e1c8.gif)
+<img src="https://raw.githubusercontent.com/KiAnA-Jj/KiAnA-Jj/main/header.svg" width="100%" alt="Terminal Boot">
 
-<h1 align="center">Hi 👋, I'm Kiana</h1>
-<h3 align="center">Full Stack Developer
+<br/>
 
-Building software and exploring new technologies.</h3>
+<img src="https://raw.githubusercontent.com/KiAnA-Jj/KiAnA-Jj/main/about.svg" width="100%" alt="Terminal Cat">
 
+<br/>
 
+<img src="https://raw.githubusercontent.com/KiAnA-Jj/KiAnA-Jj/main/skills.svg" width="100%" alt="Terminal Skills">
 
+<br/>
+
+<img src="https://ryme.md/api/render/terminal-github-stats?u=KiAnA-Jj&bg=0a0a0b&fg=e7e7ea&accent=4ade80&muted=5a5a64" width="100%" alt="Terminal GitHub">
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/KiAnA-Jj/KiAnA-Jj/main/footer.svg" width="100%" alt="Terminal Logout">
 
